@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Leandro Souza | Portifólio</title>
+    <link rel="icon" type="image/png" href="imagens/logo (2).png">
+  </head>
+  <body>
+    <div class="particulas"></div>
+
+
+    <nav class="navegacao">
+      <ul class="menu">
+        <li>
+          <a href="#inicio" class="menu-link">Início</a>
+        </li>
+        <li>
+          <a href="#sobre" class="menu-link">Sobre</a>
+        </li>
+        <li>
+          <a href="#projetos" class="menu-link">Projetos</a>
+        </li>
+        <li>
+          <a href="#contatos" class="menu-link">Contato</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+      <img
+        src="imagens/Foto-Leandro.jpg"
+        alt="Foto de Leandro Souza"
+        class="foto-perfil"
+      />
+      <h1>Leandro Souza</h1>
+      <p class="cabecalho-sub-titulo">Desenvolvedor Backend</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+      <h2 class="sobre-titulo">Sobre mim</h2>
+      <div class="sobre-caixa">
+        <p class="sobre-paragrafo">
+          Olá! Me chamo Leandro, tenho 20 anos e sou um jovem desenvolvedor
+          talentoso e versátil, começando na carreira com experiência na área.
+          Atualmente, estou me especializando em desenvolvimento Backend.
+        </p>
+      </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+      <h2 class="projetos-titulo">Meus Projetos</h2>
+      <div class="projetos-caixa">
+        <div class="projetos-cards">
+          <a href="https://oliverleandro.github.io/Pagina-Login/"><img
+            src="imagens/projeto-login.png"alt="Projeto 1"class="projetos-imagem"/>
+            </a>
+          <div class="caixa-texto-projetos">
+            <h3 class="info-projetos">Página de Login</h3>
+            <p class="paragrafo-projeto">
+              Página de login feita com html e css
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="projetos-caixa">
+        <div class="projetos-cards">
+          <a href="https://oliverleandro.github.io/Calculadora-web/">
+            <img
+            src="imagens/projeto-calcuWeb.png"alt="Projeto 1"class="projetos-imagem"/>
+            </a>
+          <div class="caixa-texto-projetos">
+            <h3 class="info-projetos">Calculadora Web</h3>
+            <p class="paragrafo-projeto">
+              Calculadora Web feita com Html, Css e JavaScript
+            </p>
+          </div>
+        </div>
+      </div>
+        <div class="projetos-caixa">
+        <div class="projetos-cards">
+          <a href="https://oliverleandro.github.io/Pagina-Login-2.0/"><img
+            src="imagens/imagem-TelaLogin2.0.png"alt="Projeto 1"class="projetos-imagem"/>
+            </a>
+          <div class="caixa-texto-projetos">
+            <h3 class="info-projetos">Página de Login 2.0</h3>
+            <p class="paragrafo-projeto">
+              Página de login 2.0 feita com html e css
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="projetos-caixa">
+        <div class="projetos-cards">
+          <a href="https://github.com/Oliverleandro/Dashboard_Cisp"><img
+            src="imagens/Dashboard.png"alt="Projeto 1"class="projetos-imagem"/>
+            </a>
+          <div class="caixa-texto-projetos">
+            <h3 class="info-projetos">Painel de Segurança Pública</h3>
+            <p class="paragrafo-projeto">
+              Dashboard feito em Python com dados da Cisp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+      <h2 class="contato-titulo">Entre em Contato</h2>
+      <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+
+        <div class="grupo-form">
+          <input placeholder="Nome" class="campo-form" id="nome" />
+        </div>
+
+        <div class="grupo-form">
+          <textarea
+            class="campo-form"
+            placeholder="Digite sua mensagem" rows="6" id="mensagem"></textarea>
+        </div>
+
+        <button type="submit" class="botao-form">Enviar whatsapp</button>
+      </form>
+    </section>
+
+    <script>
+        function enviarWhats(event) {
+            event.preventDefault()
+
+        const nome = document.getElementById('nome').value;
+        const mensagem = document.getElementById('mensagem').value;
+        const telefone = '5521990569692'
+
+        const text = `Olá! Me chamo ${nome}, ${mensagem}`
+        const msgFormatada = encodeURIComponent(text)
+
+        const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+        window.open(url, '_blank')
+    }
+    </script>
+  </body>
+
+</html>
+
+
+
+
